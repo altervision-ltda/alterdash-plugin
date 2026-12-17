@@ -15,7 +15,8 @@ Conecta o Claude ao MCP da AlterVision (`https://api.painelalter.com/mcp`) e adi
   entrega a contagem agregada de fluxo por loja e hora. Cada loja cliente é responsável por avisar
   os seus clientes de que há câmeras.
 - **Vendedores:** o MCP traz o número e a duração dos atendimentos de cada vendedor
-  (`get_metrics_from_sellers`). As skills usam esses números só somados para a equipe; a
+  (`get_metrics_from_sellers`). Os vendedores são usuários ativos da plataforma e aceitam os termos
+  de uso, que preveem essa medição. As skills usam esses números só somados para a equipe; a
   `escala-do-time` usa os nomes para montar a escala.
 - **Atendimentos gravados (AlterVez):** nas lojas com AlterVez, o MCP traz transcrições de
   atendimentos (`search_non_conversion_transcriptions`), e a `plano-de-acao-meta` as lê para achar
