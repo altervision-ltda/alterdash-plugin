@@ -11,9 +11,15 @@ Conecta o Claude ao MCP da AlterVision (`https://api.painelalter.com/mcp`) e adi
 
 ## Quem é contado e como é avisado
 
-As câmeras AlterVision não captam dado biométrico: o MCP só entrega a contagem agregada de fluxo
-por loja e hora, sem imagem nem identificação de quem entrou. Cada loja cliente é responsável por
-avisar os seus clientes de que há câmeras contando visitantes.
+- **Clientes da loja:** as câmeras AlterVision contam visitantes sem captar dado biométrico. O MCP
+  entrega a contagem agregada de fluxo por loja e hora. Cada loja cliente é responsável por avisar
+  os seus clientes de que há câmeras.
+- **Vendedores:** o MCP traz o número e a duração dos atendimentos de cada vendedor
+  (`get_metrics_from_sellers`). As skills usam esses números só somados para a equipe; a
+  `escala-do-time` usa os nomes para montar a escala.
+- **Atendimentos gravados (AlterVez):** nas lojas com AlterVez, o MCP traz transcrições de
+  atendimentos (`search_non_conversion_transcriptions`), e a `plano-de-acao-meta` as lê para achar
+  o que o cliente pediu e a loja não tinha.
 
 A identidade visual está em `skills/relatorio-pdf/references/identidade-visual.md` e o logo em
 `skills/relatorio-pdf/assets/`.

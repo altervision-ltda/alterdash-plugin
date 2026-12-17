@@ -11,8 +11,9 @@ per store) and adds four skills:
 | `plano-de-acao-meta` | How far the goal is, where the gap can come from, and what each action is worth |
 | `conectividade-uptime` | Camera uptime per store and day, hours with no data and share of estimated flow |
 
-The cameras capture no biometric data, only aggregated footfall counts per store and hour. Each
-client store is responsible for informing its shoppers that cameras count visitors.
+The cameras count visitors without capturing biometric data, and each client store is responsible
+for informing its shoppers that there are cameras. The MCP also returns each seller's number and
+length of customer services and, in stores with AlterVez, transcripts of service conversations.
 
 Details in [plugins/altervision/README.md](plugins/altervision/README.md).
 
