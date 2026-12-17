@@ -1,6 +1,6 @@
 ---
 name: relatorio-pdf
-description: Gera um relatório em PDF (A4) na identidade visual AlterVision com os dados do MCP AlterVision — fechamento do mês, resultado da semana, desempenho por loja ou por vendedor, metas, fluxo e conversão. Use quando o usuário pedir um relatório, PDF, fechamento, resumo para imprimir ou para enviar ao gerente/diretor, ou quando outra skill do plugin (escala, plano de ação, uptime) precisar entregar o resultado em PDF.
+description: Gera um relatório em PDF (A4) na identidade visual AlterVision com os dados do MCP AlterVision — fechamento do mês, resultado da semana, desempenho por loja ou da equipe, metas, fluxo e conversão. Use quando o usuário pedir um relatório, PDF, fechamento, resumo para imprimir ou para enviar ao gerente/diretor, ou quando outra skill do plugin (escala, plano de ação, uptime) precisar entregar o resultado em PDF.
 ---
 
 # Gerar relatório PDF
@@ -21,8 +21,13 @@ Descubra, perguntando só o que faltar:
 - **Período.** "Mês passado", "setembro", "última semana". Converta para datas YYYY-MM-DD a partir
   de hoje. Sem período, use o último mês fechado.
 - **Lojas.** Chame `get_stores` e resolva nomes para ids. Sem lojas citadas, use todas.
-- **Público.** Gerente de loja (uma loja, foco em vendedores e ação do dia a dia) ou diretor
+- **Público.** Gerente de loja (uma loja, foco na equipe e na ação do dia a dia) ou diretor
   (rede, ranking de lojas, meta). Isso muda a profundidade, não o visual.
+
+O relatório nunca dá nota, posição ou ranking a um funcionário identificado. Números de
+vendedores entram só como total ou média da equipe, sem nome. Se o pedido for um ranking ou
+comparação de vendedores pelo nome, explique que o relatório mostra o resultado da equipe e siga
+com ele.
 
 ## 2. Buscar os dados no MCP AlterVision
 
@@ -32,12 +37,11 @@ Faça as chamadas em paralelo quando não dependem umas das outras:
 | --- | --- |
 | Faturamento, vendas, TC, PA (UPT), ticket médio, uptime por loja | `conversion_rate_per_date` (com `includeDetails` se for mostrar dia a dia) |
 | Mesmo período de comparação (mês anterior ou mesmo mês do ano anterior) | `conversion_rate_per_date` de novo, com as datas de comparação |
-| Metas, realizado e projeção | `metas_infos` (`includeSellers` para relatório de loja) |
+| Metas, realizado e projeção | `metas_infos` (sem `includeSellers`) |
 | Atendimentos, atratividade, fluxo medido × ajustado | `get_metrics_from_stores` |
-| Ranking de vendedores | `get_metrics_from_sellers` |
+| Totais da equipe (atendimentos, duração média), sem nome | `get_metrics_from_sellers`, somado ou em média para a loja |
 | Benchmark de mercado do mês | `market_data` (mês fechado, YYYY-MM) |
 | Por que não compraram | `non_conversion_reasons_stats` (só lojas com AlterVez) |
-| Corridas em andamento | `corridas_infos` |
 
 Se uma ferramenta devolver `account_delinquent`, pare e diga ao usuário que o acesso está
 bloqueado por pagamento em atraso e deve ser regularizado no painel. Se devolver erro de

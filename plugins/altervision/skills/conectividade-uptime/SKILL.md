@@ -56,7 +56,7 @@ Procure padrões:
 ## 4. Impacto nos números
 
 Para cada loja em `atencao` ou `ruim`, diga o que fica comprometido: fluxo e TC dos dias afetados,
-comparações com o mês anterior, ranking em corridas de conversão. Se o fluxo ajustado está ativo,
+comparações com o mês anterior, metas da loja. Se o fluxo ajustado está ativo,
 explique que os números exibidos já incluem estimativa e qual parcela é estimada.
 
 ## 5. Entregar
