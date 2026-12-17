@@ -11,6 +11,9 @@ per store) and adds four skills:
 | `plano-de-acao-meta` | How far the goal is, where the gap can come from, and what each action is worth |
 | `conectividade-uptime` | Camera uptime per store and day, hours with no data and share of estimated flow |
 
+The cameras capture no biometric data, only aggregated footfall counts per store and hour. Each
+client store is responsible for informing its shoppers that cameras count visitors.
+
 Details in [plugins/altervision/README.md](plugins/altervision/README.md).
 
 ## Install

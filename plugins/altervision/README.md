@@ -9,6 +9,12 @@ Conecta o Claude ao MCP da AlterVision (`https://api.painelalter.com/mcp`) e adi
 | `plano-de-acao-meta` | Quanto falta para a meta, de onde pode vir e o que fazer, com o valor de cada ação |
 | `conectividade-uptime` | Uptime das câmeras por loja e dia, horas sem dado e parcela do fluxo estimada |
 
+## Quem é contado e como é avisado
+
+As câmeras AlterVision não captam dado biométrico: o MCP só entrega a contagem agregada de fluxo
+por loja e hora, sem imagem nem identificação de quem entrou. Cada loja cliente é responsável por
+avisar os seus clientes de que há câmeras contando visitantes.
+
 A identidade visual está em `skills/relatorio-pdf/references/identidade-visual.md` e o logo em
 `skills/relatorio-pdf/assets/`.
 
