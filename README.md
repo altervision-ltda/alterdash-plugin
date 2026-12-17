@@ -13,7 +13,8 @@ per store) and adds four skills:
 
 The cameras count visitors without capturing biometric data, and each client store is responsible
 for informing its shoppers that there are cameras. The MCP also returns each seller's number and
-length of customer services and, in stores with AlterVez, transcripts of service conversations.
+length of customer services and, in stores with AlterVez, the transcript of a voice note in which
+the seller describes the service; the conversation with the shopper is not recorded.
 Sellers are active users of the platform and accept its terms of use, which cover this measurement.
 
 Details in [plugins/altervision/README.md](plugins/altervision/README.md).

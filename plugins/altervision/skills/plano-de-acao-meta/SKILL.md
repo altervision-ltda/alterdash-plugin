@@ -13,7 +13,7 @@ contra o quê; nada de número, meta ou nome inventado.
 
 O plano trata a equipe como um todo: não dá nota, posição ou ranking a um funcionário
 identificado, nem lista vendedores por nome com seus números. Totais e médias da equipe são
-permitidos; orientação sobre um atendimento específico (uma transcrição) também.
+permitidos; orientação sobre um atendimento específico (a descrição em áudio do vendedor, transcrita) também.
 
 ## 1. Quanto falta
 
@@ -57,7 +57,7 @@ Para cada alavanca, estime o valor com a conta explícita sobre os dias restante
 - **Motivos de não-conversão evitáveis.** Ruptura de estoque, falta de tamanho, forma de pagamento:
   receita perdida por semana (vem do `non_conversion_reasons_stats`) × semanas restantes × parcela
   recuperável (diga a premissa, ex.: 30%). Cite os produtos ou pedidos que mais aparecem nas
-  transcrições.
+  descrições dos vendedores.
 - **Picos sem cobertura.** Se a conversão cai nos horários de maior fluxo, ganho de levar a TC do
   pico para a média do dia. Sugira a skill `escala-do-time` para redistribuir o time.
 - **Ticket e PA.** Se PA ou ticket estão abaixo do mês anterior:

@@ -1,8 +1,8 @@
 {
   "name": "altervision",
   "displayName": "AlterVision",
-  "description": "Skills da AlterVision sobre o MCP de fluxo, conversão, metas e uptime das lojas: escala do time, relatório em PDF, plano de ação para bater a meta e análise de conectividade. As câmeras contam visitantes sem captar dado biométrico, e cada loja cliente é responsável por avisar os seus clientes de que há câmeras. O MCP também traz o número e a duração dos atendimentos de cada vendedor e, nas lojas com AlterVez, transcrições de atendimentos; os vendedores são usuários ativos da plataforma e aceitam os termos de uso, que preveem essa medição.",
-  "version": "1.2.3",
+  "description": "Skills da AlterVision sobre o MCP de fluxo, conversão, metas e uptime das lojas: escala do time, relatório em PDF, plano de ação para bater a meta e análise de conectividade. As câmeras contam visitantes sem captar dado biométrico, e cada loja cliente é responsável por avisar os seus clientes de que há câmeras. O MCP também traz o número e a duração dos atendimentos de cada vendedor e, nas lojas com AlterVez, a transcrição de um áudio em que o próprio vendedor descreve o atendimento (a conversa com o cliente não é gravada); os vendedores são usuários ativos da plataforma e aceitam os termos de uso, que preveem essa medição.",
+  "version": "1.2.4",
   "author": {
     "name": "AlterVision",
     "url": "https://painelalter.com"

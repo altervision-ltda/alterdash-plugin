@@ -18,9 +18,10 @@ Conecta o Claude ao MCP da AlterVision (`https://api.painelalter.com/mcp`) e adi
   (`get_metrics_from_sellers`). Os vendedores são usuários ativos da plataforma e aceitam os termos
   de uso, que preveem essa medição. As skills usam esses números só somados para a equipe; a
   `escala-do-time` usa os nomes para montar a escala.
-- **Atendimentos gravados (AlterVez):** nas lojas com AlterVez, o MCP traz transcrições de
-  atendimentos (`search_non_conversion_transcriptions`), e a `plano-de-acao-meta` as lê para achar
-  o que o cliente pediu e a loja não tinha.
+- **Descrições dos vendedores (AlterVez):** nas lojas com AlterVez, o vendedor grava um áudio
+  descrevendo o atendimento, e o MCP traz a transcrição desse áudio
+  (`search_non_conversion_transcriptions`). A conversa com o cliente não é gravada. A
+  `plano-de-acao-meta` lê essas descrições para achar o que o cliente pediu e a loja não tinha.
 
 A identidade visual está em `skills/relatorio-pdf/references/identidade-visual.md` e o logo em
 `skills/relatorio-pdf/assets/`.
