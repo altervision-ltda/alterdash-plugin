@@ -1,6 +1,6 @@
 ---
 name: escala-do-time
-description: Monta a escala de trabalho dos vendedores de uma loja a partir do fluxo de visitantes por dia da semana e por hora, do tempo médio de atendimento e do desempenho de cada vendedor no MCP AlterVision. Use quando o usuário pedir para fazer, montar, revisar ou otimizar a escala, os turnos, as folgas ou o dimensionamento do time; perguntar quantos vendedores precisa em cada horário; ou dizer que falta ou sobra gente na loja em certos horários.
+description: Monta a escala de trabalho dos vendedores de uma loja a partir do fluxo de visitantes por dia da semana e por hora, do tempo médio de atendimento da loja no MCP AlterVision. Use quando o usuário pedir para fazer, montar, revisar ou otimizar a escala, os turnos, as folgas ou o dimensionamento do time; perguntar quantos vendedores precisa em cada horário; ou dizer que falta ou sobra gente na loja em certos horários.
 ---
 
 # Fazer escala do time
@@ -12,6 +12,9 @@ que cubra isso dentro das regras de jornada.
 Escrita e visual seguem `../relatorio-pdf/references/identidade-visual.md`: conclusão primeiro,
 números no padrão brasileiro, nada inventado.
 
+A escala usa só números da loja e da equipe. Não dá nota, posição ou ranking a nenhum vendedor e
+não escolhe quem trabalha em cada horário pelo desempenho individual.
+
 ## 1. Combinar as premissas
 
 Pergunte de uma vez só o que o usuário ainda não disse:
@@ -19,7 +22,7 @@ Pergunte de uma vez só o que o usuário ainda não disse:
 - **Loja** (uma escala por loja). Resolva com `get_stores`.
 - **Time:** nomes, carga semanal de cada um (ex.: 44 h, 36 h, 6 h/dia para meio período), quem
   tem restrição (estudo, folga fixa). Se o usuário não listar, ofereça os vendedores que aparecem em
-  `get_metrics_from_sellers` e peça confirmação; nunca crie nomes.
+  `get_metrics_from_sellers` (só os nomes) e peça confirmação; nunca crie nomes.
 - **Horário de funcionamento** por dia da semana.
 - **Regras de jornada.** Proponha como ponto de partida e peça para confirmar: 6x1, até 8 h/dia e
   44 h/semana, intervalo de 1 h para jornada acima de 6 h, ao menos um domingo de folga a cada três
@@ -45,10 +48,9 @@ grupos é a medida mais fiel, porque um grupo costuma ser atendido por um vended
 
 ## 3. Medir a capacidade
 
-`get_metrics_from_sellers` nas mesmas 4 semanas:
+`get_metrics_from_sellers` nas mesmas 4 semanas, somado para a loja:
 
-- **Duração média do atendimento** (minutos) da loja e de cada vendedor.
-- **Atendimentos e conversão por vendedor**, para colocar quem converte mais nos picos.
+- **Duração média do atendimento** (minutos) da equipe toda, sem separar por vendedor.
 
 Capacidade por vendedor por hora = 60 ÷ duração média do atendimento × ocupação-alvo.
 Use ocupação-alvo de 70% (o vendedor não fica 100% do tempo atendendo) e diga a premissa.
@@ -62,7 +64,7 @@ poder conferir.
 
 1. Gere a **matriz de necessidade** (hora × dia), destacando os picos.
 2. Distribua turnos por pessoa respeitando carga, folgas e regras. Priorize:
-   - cobrir os picos com os vendedores de maior conversão;
+   - cobrir os picos com o número necessário de pessoas;
    - folgas nos dias de menor fluxo;
    - rodízio justo de domingos e fins de semana.
 3. Compare **cobertura × necessidade** hora a hora e liste onde ficou faltando ou sobrando gente.
