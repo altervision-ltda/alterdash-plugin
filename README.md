@@ -53,8 +53,10 @@ fonts or other binaries; describe what Claude should build in Markdown instead.
 ## Brand guide
 
 The visual identity is in
-[identidade-visual.md](plugins/altervision/skills/relatorio-pdf/references/identidade-visual.md),
-with the logo in [relatorio-pdf/assets/](plugins/altervision/skills/relatorio-pdf/assets/).
+[identidade-visual.md](plugins/altervision/skills/relatorio-pdf/references/identidade-visual.md).
+The plugin doesn't ship the logo file: the directory refuses commands or skills that refer to an
+image or font from organizations that aren't Verified, so `relatorio-pdf` asks the user for the
+logo PNG instead.
 
 ## Support and license
 

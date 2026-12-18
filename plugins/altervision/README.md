@@ -23,8 +23,8 @@ Conecta o Claude ao MCP da AlterVision (`https://api.painelalter.com/mcp`) e adi
   (`search_non_conversion_transcriptions`). A conversa com o cliente não é gravada. A
   `plano-de-acao-meta` lê essas descrições para achar o que o cliente pediu e a loja não tinha.
 
-A identidade visual está em `skills/relatorio-pdf/references/identidade-visual.md` e o logo em
-`skills/relatorio-pdf/assets/`.
+A identidade visual está em `skills/relatorio-pdf/references/identidade-visual.md`. O plugin não traz
+o arquivo do logo: o `relatorio-pdf` pede ao usuário o caminho do PNG do logo para colocar no PDF.
 
 ## Instalar no Claude Code
 
