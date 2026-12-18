@@ -72,10 +72,15 @@ da tabela.
 ## 4. Gerar o PDF
 
 Organize o conteúdo em blocos, como em `references/exemplo.json`. Depois escreva um script Python
-com `reportlab` (se faltar, instale com `pip install reportlab`) na pasta de trabalho do usuário,
-não no diretório da skill, que desenhe esses blocos com as medidas de `references/layout-pdf.md`
-e o logo de `assets/Logo_AlterVision_branco_transparente.png` (caminho absoluto a partir do
-diretório da skill). Rode o script e corrija até o PDF sair sem erro.
+com `reportlab` na pasta de trabalho do usuário, não no diretório da skill, que desenhe esses blocos
+com as medidas de `references/layout-pdf.md` e o logo de
+`assets/Logo_AlterVision_branco_transparente.png` (caminho absoluto a partir do diretório da
+skill). O logo entra só como imagem no PDF; nenhum arquivo da skill é executado. Mostre o script ao
+usuário, rode-o e corrija até o PDF sair sem erro.
+
+Se `reportlab` (ou `matplotlib`, para gráficos) não estiver instalado, não instale por conta
+própria: diga ao usuário o que falta e o comando (`pip install reportlab`) e só instale se ele
+pedir. Sem a biblioteca, entregue o conteúdo no chat.
 
 Para um gráfico que tabela e barras não resolvem (ex.: linha diária de fluxo), gere uma PNG com
 matplotlib usando só as cores da diretriz e inclua como imagem.
