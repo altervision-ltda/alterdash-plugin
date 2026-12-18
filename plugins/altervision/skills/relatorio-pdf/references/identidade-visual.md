@@ -10,7 +10,7 @@ esquerdo do cabeçalho.
 
 | Regra | Como fazer |
 | --- | --- |
-| Arquivo | `assets/Logo_AlterVision_branco_transparente.png` (PNG branco, fundo transparente, 480 × 232 px) |
+| Arquivo | Fornecido pelo usuário: PNG branco com fundo transparente, proporção de cerca de 2,07 : 1. O plugin não traz o arquivo |
 | Posição | Canto superior esquerdo do cabeçalho; nas páginas internas, menor, ao lado do título da página |
 | Tamanho | Capa: cerca de 40 mm de largura. Páginas internas e imagens de celular: 20 a 25 mm |
 | Respiro | Espaço livre em volta igual à altura do "A" de ALTER |
