@@ -76,9 +76,10 @@ com `reportlab` na pasta de trabalho do usuário, não no diretório da skill, q
 com as medidas de `references/layout-pdf.md`. Mostre o script ao usuário, rode-o e corrija até o
 PDF sair sem erro.
 
-O plugin não traz o arquivo do logo. Peça ao usuário o caminho do logo AlterVision branco com fundo
-transparente (PNG) e use-o só como imagem no PDF. Se ele não tiver o arquivo, deixe o espaço do logo
-vazio na faixa; nunca recrie o logo com texto ou desenho.
+O plugin não traz o arquivo do logo. Baixe o logo AlterVision branco com fundo transparente de
+<https://alter-visualid.s3.us-east-1.amazonaws.com/alter_logo_branco.png> para a pasta de trabalho do usuário e use-o só como imagem no PDF.
+Se o download falhar, peça ao usuário o arquivo do logo; sem ele, deixe o espaço do logo vazio na
+faixa. Nunca recrie o logo com texto ou desenho.
 
 Se `reportlab` (ou `matplotlib`, para gráficos) não estiver instalado, não instale por conta
 própria: diga ao usuário o que falta e o comando (`pip install reportlab`) e só instale se ele
@@ -95,7 +96,7 @@ trabalho do usuário.
 Converta a primeira página em imagem (`pdftoppm -r 60 -png -f 1 -l 1 relatorio.pdf pg`) e olhe.
 Passe o checklist da diretriz:
 
-- Logo branco no canto superior esquerdo, sobre azul-marinho (se o usuário forneceu o arquivo)
+- Logo branco no canto superior esquerdo, sobre azul-marinho
 - Só as cores da tabela de cores; destaque em rosa #96084E
 - Números no padrão brasileiro e com a comparação escrita
 - Primeira frase com a conclusão; última parte com a ação

@@ -24,7 +24,7 @@ Conecta o Claude ao MCP da AlterVision (`https://api.painelalter.com/mcp`) e adi
   `plano-de-acao-meta` lê essas descrições para achar o que o cliente pediu e a loja não tinha.
 
 A identidade visual está em `skills/relatorio-pdf/references/identidade-visual.md`. O plugin não traz
-o arquivo do logo: o `relatorio-pdf` pede ao usuário o caminho do PNG do logo para colocar no PDF.
+o arquivo do logo: o `relatorio-pdf` baixa o PNG de <https://alter-visualid.s3.us-east-1.amazonaws.com/alter_logo_branco.png>.
 
 ## Instalar no Claude Code
 

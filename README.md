@@ -55,8 +55,8 @@ fonts or other binaries; describe what Claude should build in Markdown instead.
 The visual identity is in
 [identidade-visual.md](plugins/altervision/skills/relatorio-pdf/references/identidade-visual.md).
 The plugin doesn't ship the logo file: the directory refuses commands or skills that refer to an
-image or font from organizations that aren't Verified, so `relatorio-pdf` asks the user for the
-logo PNG instead.
+image or font from organizations that aren't Verified, so `relatorio-pdf` downloads the logo from
+<https://alter-visualid.s3.us-east-1.amazonaws.com/alter_logo_branco.png> instead.
 
 ## Support and license
 
