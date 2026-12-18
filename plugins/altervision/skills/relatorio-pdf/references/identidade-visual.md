@@ -10,7 +10,7 @@ esquerdo do cabeçalho.
 
 | Regra | Como fazer |
 | --- | --- |
-| Arquivo | `assets/Logo_AlterVision_branco_transparente.png` (PNG branco, fundo transparente, 480 × 232 px) |
+| Arquivo | <https://alter-visualid.s3.us-east-1.amazonaws.com/alter_logo_branco.png> (PNG branco, fundo transparente, 1189 × 575 px) |
 | Posição | Canto superior esquerdo do cabeçalho; nas páginas internas, menor, ao lado do título da página |
 | Tamanho | Capa: cerca de 40 mm de largura. Páginas internas e imagens de celular: 20 a 25 mm |
 | Respiro | Espaço livre em volta igual à altura do "A" de ALTER |

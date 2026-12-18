@@ -26,7 +26,7 @@ Pastas comuns: `/usr/share/fonts`, `~/.fonts`, `~/.local/share/fonts`, `/Library
 
 - Faixa de 56 mm de altura no topo, largura total, com o degradê #3A1446 → #14133B a 115°
   (do canto superior esquerdo para o inferior direito).
-- Logo (`assets/Logo_AlterVision_branco_transparente.png`, proporção 480 × 232) com 40 mm de
+- Logo (baixado do endereço em `identidade-visual.md`, proporção 1189 × 575) com 40 mm de
   largura, topo a 7 mm da borda superior, na margem esquerda.
 - Título em texto negrito 24 pt, branco, 14 mm acima da base da faixa.
 - Período em texto 10 pt, branco, 6,5 mm acima da base da faixa.

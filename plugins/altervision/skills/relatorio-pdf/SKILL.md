@@ -73,10 +73,13 @@ da tabela.
 
 Organize o conteúdo em blocos, como em `references/exemplo.json`. Depois escreva um script Python
 com `reportlab` na pasta de trabalho do usuário, não no diretório da skill, que desenhe esses blocos
-com as medidas de `references/layout-pdf.md` e o logo de
-`assets/Logo_AlterVision_branco_transparente.png` (caminho absoluto a partir do diretório da
-skill). O logo entra só como imagem no PDF; nenhum arquivo da skill é executado. Mostre o script ao
-usuário, rode-o e corrija até o PDF sair sem erro.
+com as medidas de `references/layout-pdf.md`. Mostre o script ao usuário, rode-o e corrija até o
+PDF sair sem erro.
+
+O plugin não traz o arquivo do logo. Baixe o logo AlterVision branco com fundo transparente de
+<https://alter-visualid.s3.us-east-1.amazonaws.com/alter_logo_branco.png> para a pasta de trabalho do usuário e use-o só como imagem no PDF.
+Se o download falhar, peça ao usuário o arquivo do logo; sem ele, deixe o espaço do logo vazio na
+faixa. Nunca recrie o logo com texto ou desenho.
 
 Se `reportlab` (ou `matplotlib`, para gráficos) não estiver instalado, não instale por conta
 própria: diga ao usuário o que falta e o comando (`pip install reportlab`) e só instale se ele
